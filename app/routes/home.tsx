@@ -1,13 +1,13 @@
-import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
-
-export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
-  ];
-}
+import NavBar from "~/components/main-navbar";
+import Hero from "~/components/hero";
+import Shorten from "~/components/shorten";
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <div>
+      <NavBar />
+      <Hero />
+      <Shorten />
+    </div>
+  );
 }
