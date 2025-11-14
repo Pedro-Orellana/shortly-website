@@ -17,3 +17,7 @@ html,
 body {
   @apply bg-white
 }
+
+.base-input {
+  @apply flex flex-1 outline-none px-4 py-3 rounded-lg bg-white placeholder-amber-400
+}
