@@ -2,7 +2,7 @@ import FeatureItem from "./feature-item";
 
 const Features = () => {
   return (
-    <section id="features" className="bg-gray-100">
+    <section id="features" className="bg-gray-100 pb-24">
       {/* main features container */}
       <div className="container mx-auto p-6">
         {/* alignment container */}
