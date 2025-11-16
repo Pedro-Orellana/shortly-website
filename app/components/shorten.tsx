@@ -51,7 +51,7 @@ const Shorten = () => {
             <p className="font-bold text-lg text-cyan-500">
               https://rel.ink/k4IKyk
             </p>
-            <button className="bg-cyan-500 px-8 py-2 rounded text-white font-bold">
+            <button className="bg-cyan-500 px-8 py-2 rounded text-white font-bold cursor-pointer hover:bg-cyan-500/70">
               Copy
             </button>
           </div>
@@ -66,7 +66,7 @@ const Shorten = () => {
             <p className="font-bold text-lg text-cyan-500">
               https://rel.ink/gxOXp9
             </p>
-            <button className="bg-gray-800 px-8 py-2 rounded text-white font-bold">
+            <button className="bg-gray-800 px-8 py-2 rounded text-white font-bold cursor-pointer hover:bg-gray-800/70">
               Copy
             </button>
           </div>
@@ -81,7 +81,7 @@ const Shorten = () => {
             <p className="font-bold text-lg text-cyan-500">
               https://rel.ink/gob3X9
             </p>
-            <button className="bg-cyan-500 px-8 py-2 rounded text-white font-bold">
+            <button className="bg-cyan-500 px-8 py-2 rounded text-white font-bold cursor-pointer hover:bg-cyan-500/70">
               Copy
             </button>
           </div>

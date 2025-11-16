@@ -13,7 +13,7 @@ const Hero = () => {
             links are performing
           </p>
           <div className="mx-auto lg:mx-0">
-            <button className="bg-cyan-500 text-white text-2xl font-bold px-10 py-5 mt-8 rounded-full">
+            <button className="bg-cyan-500 text-white text-2xl font-bold px-10 py-5 mt-8 rounded-full cursor-pointer hover:bg-cyan-500/70">
               Get started
             </button>
           </div>

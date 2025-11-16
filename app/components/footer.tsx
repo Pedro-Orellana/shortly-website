@@ -7,13 +7,13 @@ const Footer = () => {
         <img src="/images/logo.svg" alt="shortly logo" />
 
         {/* container for menus */}
-        <div className="flex flex-col space-y-6 md:flex-row md:space-y-0 md:space-x-24">
+        <div className="flex flex-col mt-18 space-y-18 md:flex-row md:space-y-0 md:space-x-24 md:mt-0">
           {/* container for menu 1*/}
-          <div className="flex flex-col items-start space-y-4">
+          <div className="flex flex-col items-center space-y-4 md:items-start">
             {/* menu title */}
-            <div className="text-white font-bold">Features</div>
+            <div className="text-white font-bold text-lg">Features</div>
 
-            <div className="flex flex-col items-start w-5 space-y-4">
+            <div className="flex flex-col items-center w-full space-y-4 md:items-start md:w-5">
               <a
                 href="#"
                 className="text-gray-300 text-left hover:text-cyan-500"
@@ -36,11 +36,11 @@ const Footer = () => {
           </div>
 
           {/* container for menu 2*/}
-          <div className="flex flex-col items-start space-y-4">
+          <div className="flex flex-col items-center space-y-4 md:items-start">
             {/* menu title */}
-            <div className="text-white font-bold">Resources</div>
+            <div className="text-white font-bold text-lg">Resources</div>
 
-            <div className="flex flex-col items-start space-y-4">
+            <div className="flex flex-col items-center space-y-4 md:items-start">
               <a href="#" className="text-gray-300 hover:text-cyan-500">
                 Blog
               </a>
@@ -54,11 +54,11 @@ const Footer = () => {
           </div>
 
           {/* container for menu 3*/}
-          <div className="flex flex-col items-start space-y-4">
+          <div className="flex flex-col items-center space-y-4 md:items-start">
             {/* menu title */}
-            <div className="text-white font-bold">Features</div>
+            <div className="text-white font-bold text-lg">Features</div>
 
-            <div className="flex flex-col items-start space-y-4">
+            <div className="flex flex-col items-center space-y-4 md:items-start">
               <a href="#" className="text-gray-300 hover:text-cyan-500">
                 Link shortening
               </a>
@@ -73,7 +73,7 @@ const Footer = () => {
         </div>
 
         {/* container for social */}
-        <div className="flex space-x-6">
+        <div className="flex space-x-6 mt-18 md:mt-0">
           <a href="#">
             <img
               src="/images/icon-facebook.svg"

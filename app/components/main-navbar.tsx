@@ -43,7 +43,7 @@ const NavBar = () => {
             <div className="mx-2 group-hover:border-b" />
           </div>
 
-          <button className="rounded-full bg-cyan-500 px-8 py-2 text-white">
+          <button className="rounded-full bg-cyan-500 px-8 py-2 text-white hover:bg-cyan-500/70 cursor-pointer">
             Sign up
           </button>
         </div>
